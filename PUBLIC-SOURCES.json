@@ -11,8 +11,8 @@
       "sha256": "5c0e17386f5716fadfbf2e6599769715a236e3069629e7087b421d3af8c55721"
     },
     "README.md": {
-      "bytes": 15745,
-      "sha256": "a1ba9260e8b2d96c57020f864629951d2472a37c760c1842ccc8d7bee47190b0"
+      "bytes": 16445,
+      "sha256": "37ac4a496cb91d5a6636c5ba840b4806dd46b64e86695ad6cbc2dd1e7a5f7452"
     },
     "backend/__init__.py": {
       "bytes": 37,
@@ -423,8 +423,8 @@
       "sha256": "40cf1743a01c0d60f519b55248a20903b205055308bfa9e1a46bd92607c099dd"
     },
     "backend/gg_protocol_node.py": {
-      "bytes": 52966,
-      "sha256": "36fec9994e19441b451491311dd2fd2d1d3f58dd6d526ee3e7de47acb57be7d2"
+      "bytes": 53010,
+      "sha256": "b963c199b95a5dede0e3df70efef6fde3867c187a8c286d8f6d6d3ab77af59ce"
     },
     "backend/gg_protocol_operation_submission.py": {
       "bytes": 15165,
@@ -443,8 +443,8 @@
       "sha256": "ea6c3e709f2abd8978f54eddc2f893d9c500a0c6927365d32c033ab4adf5801c"
     },
     "backend/gg_protocol_payments.py": {
-      "bytes": 66416,
-      "sha256": "2b653b722f0f11e24c64baeafb213d8da488d12448fc59dc184564fbd535966c"
+      "bytes": 72226,
+      "sha256": "e9aba967616a360cd9943049cc61d902b975604f885f69e49bbc79ea3504df29"
     },
     "backend/gg_protocol_pool_offer.py": {
       "bytes": 7199,
@@ -471,8 +471,8 @@
       "sha256": "78533bcdadec8832cd5094899d1ae61bb2fd0eec5816e1de28e70a361272450e"
     },
     "backend/gg_protocol_runtime.py": {
-      "bytes": 361434,
-      "sha256": "b1fb1f78e0fdf3d633085844c8be991de09ef213bd37fa848e23ab834f430da9"
+      "bytes": 362036,
+      "sha256": "0c9f50d9d4ee486729a27331df41d06f99058179a80cbc00737801155ce53f6c"
     },
     "backend/gg_protocol_setup.py": {
       "bytes": 38957,
@@ -1115,8 +1115,8 @@
       "sha256": "d34d2636a0464ebd11360d6154a54ad83f79fb473c6890e82df29b40152f71f5"
     },
     "support/gg-cli/repository-README.md": {
-      "bytes": 15745,
-      "sha256": "a1ba9260e8b2d96c57020f864629951d2472a37c760c1842ccc8d7bee47190b0"
+      "bytes": 16445,
+      "sha256": "37ac4a496cb91d5a6636c5ba840b4806dd46b64e86695ad6cbc2dd1e7a5f7452"
     },
     "support/gg-cli/repository.gitignore": {
       "bytes": 264,
