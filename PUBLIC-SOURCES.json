@@ -11,20 +11,28 @@
       "sha256": "5c0e17386f5716fadfbf2e6599769715a236e3069629e7087b421d3af8c55721"
     },
     "README.md": {
-      "bytes": 9062,
-      "sha256": "1d535149bc7e05fd16cb75c157421a25331949675e9a59196a171d9574840413"
+      "bytes": 15745,
+      "sha256": "a1ba9260e8b2d96c57020f864629951d2472a37c760c1842ccc8d7bee47190b0"
     },
     "backend/__init__.py": {
       "bytes": 37,
       "sha256": "41f79b5fcf2fab54b9bbfd86ca3e2c8d5d391f14f913154af16435ebd54b6acf"
     },
     "backend/application_paths.py": {
-      "bytes": 6147,
-      "sha256": "695b433dab6b1d1458260c27dd09f460aa9dc557d15861d9d967dde5fa11684c"
+      "bytes": 6183,
+      "sha256": "2da9995d4300268445ecdd16030bc6be282561b93f90771be8599c8191e4fa6e"
     },
     "backend/bitcoin_address.py": {
       "bytes": 1697,
       "sha256": "31eb666ca15e8c3787cb3af715031da519e9dacae09bf1fd8d776fdce1cfaa39"
+    },
+    "backend/cli_readiness.py": {
+      "bytes": 3061,
+      "sha256": "f53450df7136de9c474f0a16233e4c6b81ebc0c7c579aa5e7b43b5056e61bb00"
+    },
+    "backend/control_plane_contract.py": {
+      "bytes": 43789,
+      "sha256": "2e3e54571e13d05afe8748684adc8e5696ae91749c2d24f5339dc15b84eb7656"
     },
     "backend/crypto_contract.py": {
       "bytes": 18049,
@@ -46,17 +54,37 @@
       "bytes": 5826,
       "sha256": "9e78d5a4c997d2f2a7ba7e10a194314f08cd59d8ffb75bfef9a601f269053543"
     },
+    "backend/gg_account_address.py": {
+      "bytes": 842,
+      "sha256": "afe0903768135367a7f477eb12a580d63f4fbec3f66ffab9772ad13a2656aae9"
+    },
     "backend/gg_block_graph.py": {
       "bytes": 10935,
       "sha256": "c4b520fa640c1f04fcd420ac53f47a4eb81c982c9c80b024a2e7cf23e089a984"
     },
+    "backend/gg_carrier_cli.py": {
+      "bytes": 9805,
+      "sha256": "f3295e54bc67b4d5c58e0fa18c75a84c70e52628e72064942cc1ae5b6fca6c72"
+    },
+    "backend/gg_carrier_discovery.py": {
+      "bytes": 8433,
+      "sha256": "1bc44d3a6245a73cc84fe875b4abad2a1b82db3543d9a52d78d6600b563760df"
+    },
+    "backend/gg_carrier_link.py": {
+      "bytes": 12956,
+      "sha256": "e41fb2cc0607a31be6e241f97368f6a9dad8fd0c661678c90da0aa49220b601b"
+    },
+    "backend/gg_carrier_stream.py": {
+      "bytes": 5486,
+      "sha256": "9104e774addd40bf52647b2bd207ce9a8821d0771cdc8728903598ffdcbf389a"
+    },
     "backend/gg_committee_history.py": {
-      "bytes": 12850,
-      "sha256": "a382552b86c3cca70408facc13a449083a78af5164e4828aeedba2bd8f584c91"
+      "bytes": 17568,
+      "sha256": "12c1430798c95bf4e027eca8861b3d3e48f9dbc29a263f000350c027ae5e0452"
     },
     "backend/gg_consensus.py": {
-      "bytes": 52832,
-      "sha256": "428efc0fcc2fc577b6e8f2f60f112bb92ad86d7c0cb3097ba78b2c0d25473a8c"
+      "bytes": 58150,
+      "sha256": "6a3002b554c9e53dbeffae5bae4471e7ddca0185bfbe979fe12911d0945b3443"
     },
     "backend/gg_consensus_membership.py": {
       "bytes": 11167,
@@ -67,12 +95,16 @@
       "sha256": "f3bad7e50e738a9433e426c317e36e985a92887c2a55ae48d5039e1b03a78434"
     },
     "backend/gg_consensus_process.py": {
-      "bytes": 19944,
-      "sha256": "5bea44a17db1b9ee8e592c30cd7b9218a0397bdaa6b5eac73c3cf8b435af65b3"
+      "bytes": 30566,
+      "sha256": "628d53a1f784beebbafffdee2da51bca39b7fd4bc57d025e2d1949d4d34cedfe"
     },
     "backend/gg_consensus_profile.py": {
-      "bytes": 31753,
-      "sha256": "6f4b03a65162221d7e5c56a1d3526c44cf162a233cf57bc57e432d958cbbfc04"
+      "bytes": 45118,
+      "sha256": "26fc2ad2b79f20a8f66ac7654e7fac23ca1b73708577de4a5282b1ef0ba38cb3"
+    },
+    "backend/gg_consensus_wal_archive.py": {
+      "bytes": 37874,
+      "sha256": "d8eede016e051b0121496227a16dc8f4f2ff96c550e789e4d1088402a2721098"
     },
     "backend/gg_dag_archive.py": {
       "bytes": 10484,
@@ -91,8 +123,8 @@
       "sha256": "738b8397bb2d960e5ca129aa2769666d62ab2307913bf0b09b6bf6def1088f59"
     },
     "backend/gg_dag_json.py": {
-      "bytes": 2940,
-      "sha256": "5ae0ababe9977b2fd8b61c42424ea0e7ce810f0a586b47faa5d33a9a9340b641"
+      "bytes": 3220,
+      "sha256": "4d40d55b29821ade0a14ab5167f1a617af0b073ef0b39cbd3ca098a9278ddbba"
     },
     "backend/gg_dag_order_history.py": {
       "bytes": 5532,
@@ -130,13 +162,33 @@
       "bytes": 8270,
       "sha256": "bf9265f145ed50927a63113f3a5ada23932876cbcd9bfba3e1d8cab31a827994"
     },
+    "backend/gg_dagoblin_explorer.py": {
+      "bytes": 28048,
+      "sha256": "275a8956621ef9f326c039cb51bf091d9747d4897429156971f251df9f8d56f7"
+    },
+    "backend/gg_dagoblin_history.py": {
+      "bytes": 30478,
+      "sha256": "9a2b7ed23ff3d0a985952facb8e94a0b21e0346e36014a4cbaf142bd002e3436"
+    },
+    "backend/gg_desktop_testnet_host.py": {
+      "bytes": 3849,
+      "sha256": "f4f7aa47eac209255ba93e6f61b89ddd5d8f23d82dc5fe9992c295ffab125d97"
+    },
     "backend/gg_ed25519.py": {
       "bytes": 5394,
       "sha256": "03e3083f97a16fbeb0da2d96a695d7b023455575ddd0ec45c8f4715592336f92"
     },
+    "backend/gg_external_payment_relay.py": {
+      "bytes": 23227,
+      "sha256": "72596e9aa1f58f949fcf31d1011c67fff62706d924056c7cf6f591ad59a9534a"
+    },
+    "backend/gg_external_payment_sender.py": {
+      "bytes": 33799,
+      "sha256": "5d28e6b95d6b39af61e09ff034f7d34410b7a5dbb5602117cafbcbdb6e4295bf"
+    },
     "backend/gg_financial_account.py": {
-      "bytes": 53180,
-      "sha256": "e999f46417866c45c56dc6928fc0f4b8c3f08babed140d0eed9cff1595672e28"
+      "bytes": 121322,
+      "sha256": "89cac2f7e7c6c84944531ce91ddc8f3a6efd3b799e8eae9a29543027340b6f3f"
     },
     "backend/gg_financial_archive.py": {
       "bytes": 9781,
@@ -147,12 +199,12 @@
       "sha256": "2d6b82a878c80f4070fe69b2ebdd7cb652cbf5dbc7529bd55da5f27c09beb069"
     },
     "backend/gg_financial_dag.py": {
-      "bytes": 13764,
-      "sha256": "7d58688062c7158487f27a96b94fa528fdc0a5a6f1686cb673b91cb40f459cb4"
+      "bytes": 13830,
+      "sha256": "30c406e1f107f184802f6a3af54a55afa9da8e35258cff15d6049636917a7b9f"
     },
     "backend/gg_financial_economy.py": {
-      "bytes": 15376,
-      "sha256": "ab7ab43f08a48855499b2b3e99a188ea879761348a42e25fe845ea81c2770a58"
+      "bytes": 15971,
+      "sha256": "091f2e56c9c3caf98d1182de308ee441ea2454cd5f980177b8b56823b8f42bbb"
     },
     "backend/gg_financial_own_archive.py": {
       "bytes": 11468,
@@ -171,8 +223,8 @@
       "sha256": "e95cb6a8dc3eee4242b706985a63e5f1c8514703072dbd09fd764aef4d89c73b"
     },
     "backend/gg_financial_protocol.py": {
-      "bytes": 19826,
-      "sha256": "e2aef1870c176e6e46da8350d4cba182ed9ae9379427154fd512865bbdf268ec"
+      "bytes": 25382,
+      "sha256": "5f7bd0216e7739a4f58db05891ed5770dd188a2108ce2cc8d3d7d1caef4ac287"
     },
     "backend/gg_financial_relay.py": {
       "bytes": 12637,
@@ -187,8 +239,8 @@
       "sha256": "06323eee7b3cc65aacc3253abb1fc8e22ada78348c3ffce055c9331e5b7cb2a8"
     },
     "backend/gg_financial_wire.py": {
-      "bytes": 19136,
-      "sha256": "386706daf8694670843be99e1755cbe80a029f9766117ffd835c15d7d6e3848f"
+      "bytes": 30855,
+      "sha256": "5c96c750ea65889fc957ece59d8f2fa892c51a643d3647b6b79c21530c41d03f"
     },
     "backend/gg_lan_admission.py": {
       "bytes": 3440,
@@ -207,8 +259,28 @@
       "sha256": "299830ec03d1a9e7a2e5ed2800986a2004f646913aacab110262d67867abcae2"
     },
     "backend/gg_local_history_status.py": {
-      "bytes": 6694,
-      "sha256": "3cfbf1d353e3d46ec6637d670913482bac8e64ac7dd9426b8c23accd4c67c4ef"
+      "bytes": 7324,
+      "sha256": "6afd1551d21249991dd7228acb78d9a4303e6b104cbfb16bc4ad3fcfeadeae71"
+    },
+    "backend/gg_local_testnet.py": {
+      "bytes": 92569,
+      "sha256": "b13ae8b436c66ec16d4dc8c52790568993b12db2304fc96b081b467ec65db12b"
+    },
+    "backend/gg_local_testnet_limits.py": {
+      "bytes": 558,
+      "sha256": "92418dcb7f951f0d440432601653b650e27cde7da68b99c55ffc07364d6a562f"
+    },
+    "backend/gg_local_testnet_process.py": {
+      "bytes": 13886,
+      "sha256": "57188d1d077dd5c7d41a83afd3854a019e10caf6ff3eaf28055889a18d2af836"
+    },
+    "backend/gg_local_testnet_storage.py": {
+      "bytes": 15390,
+      "sha256": "fc0e2ecbe7d89eb8db1a47adb726709645987ac3804c1e568122e740a9f22b67"
+    },
+    "backend/gg_local_testnet_worker.py": {
+      "bytes": 104585,
+      "sha256": "96e37a9fccc5356cb7ed15f6fdd4937ec9b5955e6d66193b9fb271c95db376b2"
     },
     "backend/gg_lossless_wire.py": {
       "bytes": 7866,
@@ -219,20 +291,24 @@
       "sha256": "1789dfb28d0fcebf838427ba59e4a506c12070ce79a91bf7a8121587c36c368e"
     },
     "backend/gg_native_pipe_lifecycle.py": {
-      "bytes": 14415,
-      "sha256": "2b2878e38fd78ae7d88f87ef13ff827611bcb086bab7b828b7ae921fb57cf374"
+      "bytes": 14451,
+      "sha256": "73b6b601309b2f78dc1b14245f741ff0fc2bcbae47624e6519d8791afa734427"
     },
     "backend/gg_native_process_policy.py": {
-      "bytes": 12267,
-      "sha256": "b16d3b6fb523a0107bcc0060c03806440adc63e68a081e83380f4b65bc79b589"
+      "bytes": 21417,
+      "sha256": "9829606b651ae24e27a244d74b0f75a9d215128a941e4ea7563268ada9906bfe"
     },
     "backend/gg_native_resources.py": {
-      "bytes": 12184,
-      "sha256": "f2ae90003937314737987d8c4dbe959d5d4b9cd920a433a0dedda1f3e7ea2073"
+      "bytes": 28003,
+      "sha256": "f2d1ea86745dd78e09cb9b057e6d3f2bc68d37e6e3e0932a81e667102aa8d702"
     },
     "backend/gg_native_start.py": {
-      "bytes": 10939,
-      "sha256": "bce3483e1683c6ff1b22da24c1c0b1673ff6ab0d1fc54c8c6df1bc97ab3c3507"
+      "bytes": 12791,
+      "sha256": "d54a3d6162e80eab2cdacd5bed99b8f1aa33a5929dc2f95cfdfb1164eedfd2b6"
+    },
+    "backend/gg_native_stop_control.py": {
+      "bytes": 17941,
+      "sha256": "8ead8fca2891ce17fd87ef99bec393fd33af1a46c61563c8671e8f66aca30a78"
     },
     "backend/gg_network_archive.py": {
       "bytes": 13322,
@@ -242,13 +318,17 @@
       "bytes": 20575,
       "sha256": "a6a22166f8bb232987f99c7e699b8ef9844dd788b8e405a65564bc30a181b323"
     },
+    "backend/gg_node_device_plan.py": {
+      "bytes": 6311,
+      "sha256": "037ddc237c2e926e107ca09bc9027645dcb0baca2ae3dd588e4883e5cb0d9136"
+    },
     "backend/gg_node_store.py": {
-      "bytes": 56895,
-      "sha256": "336d5ca222e62dd6f66497d3cf66a5b88be4180831bd8cb83a1e291010cbdd70"
+      "bytes": 59307,
+      "sha256": "fcfe63b8b198dd3441ccce8d47b565ac6ad1f26b569a1f140304e93c108aca88"
     },
     "backend/gg_node_vault.py": {
-      "bytes": 2687,
-      "sha256": "193be5f315587c57b7a9b346567cd91da443061b08495e1f50ddac54c69b81e1"
+      "bytes": 2717,
+      "sha256": "f0d32da44b4b73978ade091faa19280d77a7213e8456905f2ca99a13d7a9a96e"
     },
     "backend/gg_observer_control.py": {
       "bytes": 15542,
@@ -263,20 +343,36 @@
       "sha256": "dfbcb2f2b37d95c2518a6e0883ad71dad98a3510f2b9508648c37ea7ee56e3c4"
     },
     "backend/gg_observer_profile.py": {
-      "bytes": 24558,
-      "sha256": "1d94c9a4a8e511fd7cfb4141d0f509e7f59c045c8757cd8dd7165f2b1d86bb9c"
+      "bytes": 25618,
+      "sha256": "7fe1cae028370d8deb598a728ed5a793739e9694820d4e27e805504bd94faf3c"
     },
     "backend/gg_observer_recovery.py": {
       "bytes": 4245,
       "sha256": "fa2ecdecbdccef113f451b8a79f76001b05efb2ffd30e8b8ca78a067058f28e0"
     },
+    "backend/gg_opencl_sha256.py": {
+      "bytes": 34129,
+      "sha256": "ab57a29c2f6666112da4b3e4a6b624bba890df2cce463fc0f4384a94b2f77cf4"
+    },
+    "backend/gg_owned_public_verification.py": {
+      "bytes": 27749,
+      "sha256": "0986f63c5ec720a087920a54bb2ae51c055df2695458c6df8bd080ac72fb0523"
+    },
     "backend/gg_parallel_dag.py": {
-      "bytes": 122678,
-      "sha256": "c031124f42199b96db39ba9b371976638bd455fa6151b7350904e9140c73c34b"
+      "bytes": 122748,
+      "sha256": "6654a85cb60b0d373ace15dbbcdceca72c86b8f8cb1d059de1fc7f3bc7c6158d"
+    },
+    "backend/gg_participation_menu.py": {
+      "bytes": 19614,
+      "sha256": "dac15909afa531bee455d4a24480e4d53f39c89ba66d4e4bf4eedd6bdbe4bf46"
     },
     "backend/gg_peer_scan.py": {
       "bytes": 3542,
       "sha256": "7afaa000a92546f0eda656f2573d59fd4fbe0eb239cdf9f4e98b23508fc9a9e6"
+    },
+    "backend/gg_pool_operator_menu.py": {
+      "bytes": 24851,
+      "sha256": "1e4d5b71c0b6fb6d1e675ebb2259133e680ea997e8a26d8d76c27652959f382c"
     },
     "backend/gg_posix_native.py": {
       "bytes": 9669,
@@ -287,48 +383,124 @@
       "sha256": "03cb591201f9525cf3d72095d3d2950470ebcb2e56406dd511e60d3da617f7b4"
     },
     "backend/gg_protected_journal.py": {
-      "bytes": 31172,
-      "sha256": "4a46c634b5744f5d900139e751fc19008d6d92455ad1a6d856edbd1982779e68"
+      "bytes": 31378,
+      "sha256": "412d861db3ffef5f5e697149e78ed702272bee40bbb11612dba6fb8dcc4232c4"
     },
     "backend/gg_protected_restore.py": {
-      "bytes": 36002,
-      "sha256": "3d81182a7e8feb5622b8815a13b6d9d5b52a3e7ecbf4fe91454fd08ae84e388b"
+      "bytes": 49337,
+      "sha256": "b85834066f41a8d9e742fc9f09dac3505938c797518303ccd35ad4d4f3a77c1e"
+    },
+    "backend/gg_protocol_connections.py": {
+      "bytes": 21065,
+      "sha256": "c91ad6563d9e28423ccd4bf1c2f76ae3bd67a580d87630307a4c40c520106b68"
+    },
+    "backend/gg_protocol_diagnostics.py": {
+      "bytes": 1896,
+      "sha256": "e176eebd9adbd7b59ccd952a540274d96e402c3ad782de8ad0809fc271686c31"
+    },
+    "backend/gg_protocol_endpoint.py": {
+      "bytes": 4146,
+      "sha256": "e2bac36aec7bbc58ee773724569a405be79a899741bec424ba14a80ce684ed1c"
+    },
+    "backend/gg_protocol_governance.py": {
+      "bytes": 9208,
+      "sha256": "2ece7b9afb11d6104ae663f1fac5fe376521aa3a90074006989d7fe411b9d7c7"
+    },
+    "backend/gg_protocol_host.py": {
+      "bytes": 32979,
+      "sha256": "06c3553a425832b5e8d409c4cfd2fd79b244f281739da368471be8f893819528"
     },
     "backend/gg_protocol_inbox.py": {
-      "bytes": 18971,
-      "sha256": "9cbfd8d5d0577381287ca08df5c456d3281d5b6340e453e5db303ab332b752b4"
+      "bytes": 22338,
+      "sha256": "9c8609ac002ca555f4ad335e49396ac5f8b2eed6d8d488a3a6f25442d673a54e"
+    },
+    "backend/gg_protocol_join.py": {
+      "bytes": 7481,
+      "sha256": "f89b5a4d846e1c5e95263f0f765851f7dd7d9a11b1014cce84f2337ea9cd7c43"
     },
     "backend/gg_protocol_light.py": {
-      "bytes": 10480,
-      "sha256": "c4f929ea2381747e27a5d135104c46216453f293505f20233607b99824a6c662"
+      "bytes": 24317,
+      "sha256": "40cf1743a01c0d60f519b55248a20903b205055308bfa9e1a46bd92607c099dd"
     },
     "backend/gg_protocol_node.py": {
-      "bytes": 24986,
-      "sha256": "090fb9c522333d31702b623741653c63b8272b0c7dde48a434f1863c7bcd3e6c"
+      "bytes": 52966,
+      "sha256": "36fec9994e19441b451491311dd2fd2d1d3f58dd6d526ee3e7de47acb57be7d2"
+    },
+    "backend/gg_protocol_operation_submission.py": {
+      "bytes": 15165,
+      "sha256": "44474188ff5cd242d12a863d0fa63ff8b8021a0ea3b9155e3c63b156cb9ae3a3"
     },
     "backend/gg_protocol_operations.py": {
-      "bytes": 19803,
-      "sha256": "60e32a83602a27efc316fc3aa57b6923389c0ba231c33a40eeeba28e8612210a"
+      "bytes": 37011,
+      "sha256": "d109d6d7a15dd4223ea3faea8e6afdbdfcba45b68e004a783dc442202ee247b8"
+    },
+    "backend/gg_protocol_participation.py": {
+      "bytes": 58862,
+      "sha256": "8244b5d7ba35ec700950289b5cb59ce57b5dc742e87dfe4ed5573c16982229b3"
+    },
+    "backend/gg_protocol_payment_relay.py": {
+      "bytes": 12069,
+      "sha256": "ea6c3e709f2abd8978f54eddc2f893d9c500a0c6927365d32c033ab4adf5801c"
+    },
+    "backend/gg_protocol_payments.py": {
+      "bytes": 66416,
+      "sha256": "2b653b722f0f11e24c64baeafb213d8da488d12448fc59dc184564fbd535966c"
+    },
+    "backend/gg_protocol_pool_offer.py": {
+      "bytes": 7199,
+      "sha256": "a06ec708bd67e76604a11ecf7824adbfa1d0f9ae7cb62d0afcf72df0e78a5ba3"
+    },
+    "backend/gg_protocol_pool_operator.py": {
+      "bytes": 37420,
+      "sha256": "88ee24054d2669d19381c7f7e62f179dc0a73e63224f30658b0d9b7fd7ff2334"
     },
     "backend/gg_protocol_producer.py": {
-      "bytes": 32412,
-      "sha256": "9d9b70036fedf1e8da5e81e4ba09a128b20c18d0ca0187146344961e7b52998e"
+      "bytes": 97303,
+      "sha256": "b01a09d2df3371189e37d6cfae9b2a4dd0abe97ea86d0c2819c599fa8f74e6a9"
     },
     "backend/gg_protocol_provisioning.py": {
       "bytes": 17706,
       "sha256": "4fd8931894aef848d7e24eb7b55edf5d8d890c4a35a1cb4751c5948670ba2a33"
     },
+    "backend/gg_protocol_recipients.py": {
+      "bytes": 2604,
+      "sha256": "690c631340655a4342c5d70098ffcc7cb2143c7f987c53f11e5836264a14485b"
+    },
+    "backend/gg_protocol_reconnect.py": {
+      "bytes": 21898,
+      "sha256": "78533bcdadec8832cd5094899d1ae61bb2fd0eec5816e1de28e70a361272450e"
+    },
     "backend/gg_protocol_runtime.py": {
-      "bytes": 134867,
-      "sha256": "75b1f8f04ba1efebad32e9e3fe6b9414172468b9c86da8830141203d41d60e7a"
+      "bytes": 361434,
+      "sha256": "b1fb1f78e0fdf3d633085844c8be991de09ef213bd37fa848e23ab834f430da9"
     },
     "backend/gg_protocol_setup.py": {
-      "bytes": 29049,
-      "sha256": "30ed7d397222c99f044cace2c8b6b4b78114612847d050778889742d78630fd3"
+      "bytes": 38957,
+      "sha256": "bf05ee9b5648e597378fcf4f3eb7496e422a59a04e762af4e2b3ada38c29c521"
     },
     "backend/gg_protocol_transport.py": {
-      "bytes": 19164,
-      "sha256": "212bb044ff2b710b3f9f02017fdcdf888a4b03d7e3afb5e50c1f0511de784662"
+      "bytes": 30391,
+      "sha256": "19e352f929a33e08413664026d6f6b010f9f779c5ce6c84c3e9e3518785aa124"
+    },
+    "backend/gg_protocol_upgrade.py": {
+      "bytes": 27436,
+      "sha256": "c83e4821ed124684323f942e35608e29b4b5ca7020cebb829def438100796438"
+    },
+    "backend/gg_protocol_wallet_ingress.py": {
+      "bytes": 11763,
+      "sha256": "922cd4dc332e4acff8f19bfc7eda38dece7a5071489ed8be2ec901bc208e9591"
+    },
+    "backend/gg_protocol_wallets.py": {
+      "bytes": 16083,
+      "sha256": "efc436052a8e97642c7f561e70c0ace643a7a6c8cf97e16e5c7d101e6a7c2778"
+    },
+    "backend/gg_protocol_work_renewal.py": {
+      "bytes": 35149,
+      "sha256": "8eadb8dd1480e70ed180a4440f495a45e85cd0eb8884b08704663d4061bd2605"
+    },
+    "backend/gg_protocol_work_window.py": {
+      "bytes": 14787,
+      "sha256": "c8e8180bb37c4e8207ffe3f8e921aaf9b3c07385179583971fb3e0f94c414159"
     },
     "backend/gg_segmented_authority.py": {
       "bytes": 21465,
@@ -354,9 +526,21 @@
       "bytes": 14100,
       "sha256": "0f75c155df94edd92025ec7c74678fb40d9d081bddc457adc3955314feca787a"
     },
+    "backend/gg_testnet_client_session.py": {
+      "bytes": 33992,
+      "sha256": "9a54fc5ec03c3fbc6ec2cdbaf7f31b666067bb8cf77d63bd9a01b2f071dd96aa"
+    },
     "backend/gg_testnet_process.py": {
       "bytes": 8830,
       "sha256": "2c0fa1e24050500f6f91504981706ec3799c5d8f1905abb27fd236bfc8811c8e"
+    },
+    "backend/gg_testnet_recovery.py": {
+      "bytes": 31779,
+      "sha256": "dcffdda841add00cd85f5897d076357e10b950db5ae1eb524d281ef964eddfb7"
+    },
+    "backend/gg_transaction_carrier.py": {
+      "bytes": 12088,
+      "sha256": "68b17277e2a5aa979d1e95287eb6cf3147a3339e52bd46f5a45576665b862030"
     },
     "backend/kaspa_address.py": {
       "bytes": 2404,
@@ -371,8 +555,8 @@
       "sha256": "359c80f75cc76ed9110ff22c2018a582e16a83ba2ed65d91b70f9ebfd1561d06"
     },
     "backend/local_node_observation.py": {
-      "bytes": 24404,
-      "sha256": "0ed00878fe74accf1b7c510be796b2bf292cf7391f7e0a3a08285257f5738955"
+      "bytes": 61018,
+      "sha256": "1a28402d0877b4a652619e23542cec178cfcb5b0ffe8234e54d271423dd1d508"
     },
     "backend/marketplace_contract.py": {
       "bytes": 34143,
@@ -395,8 +579,8 @@
       "sha256": "6a2ca085ec3fbcdc88f300efe587184e344e44d7028010664b8dd6a1ee3ad3b1"
     },
     "backend/omni_assets.py": {
-      "bytes": 14708,
-      "sha256": "a3caa7e59e0366e597e4c7a063223134978e6a3bf379b8586b95b2e4c4ec9903"
+      "bytes": 15396,
+      "sha256": "e7b09496c04207f89ec66bd71c9bf78bb74b81047cb14e3ee295bd0644e9483b"
     },
     "backend/omni_discovery.py": {
       "bytes": 7716,
@@ -406,13 +590,17 @@
       "bytes": 10961,
       "sha256": "7be11028b7a65b07274b6644758770cb60b30c328d9cebc14da37e0a0cd78309"
     },
+    "backend/omni_transport.py": {
+      "bytes": 7795,
+      "sha256": "0d1961dad6d42870e0f81a253bbfbc40dd93aceb99a5972c0b80444571d2c21c"
+    },
     "backend/omni_wallet.py": {
-      "bytes": 13404,
-      "sha256": "f2f16f1cd6f22fca3ddb18db5651bbf1b553c65baab689c00ee0332dea4211f3"
+      "bytes": 18317,
+      "sha256": "c253854a355c27a63111d3562aae8266803de6e800a0bc092c113add68c3f29a"
     },
     "backend/platform_files.py": {
-      "bytes": 14133,
-      "sha256": "2e4eb6e9c1a762519e9221c479ccd81f863c8d61bdd02d5fbf4648105ec17a1f"
+      "bytes": 14768,
+      "sha256": "770f96a8804e5faf3536a33db7f28089f004e29dbdaf69285509a12983b06776"
     },
     "backend/platform_process.py": {
       "bytes": 6476,
@@ -427,12 +615,24 @@
       "sha256": "da6cfd1e68fe9e271fb32c522ea6b15dab089c8d4b45fce252d183067aa62cb7"
     },
     "backend/research_desk.py": {
-      "bytes": 33910,
-      "sha256": "fb9c075e0a6949bdb2b96f43e1a2c1b2c1b0a10e6e03bebab16c17a1075bc049"
+      "bytes": 35333,
+      "sha256": "80ba185263c7e0c7934959081a107c6c88db4abc2709d3aee70b51ead91b0311"
+    },
+    "backend/research_evaluation.py": {
+      "bytes": 16994,
+      "sha256": "b4c275b0b58b0c8632c6b739ca30cc04d5004f2da11e9c909364cd78d43b295e"
+    },
+    "backend/research_evidence.py": {
+      "bytes": 11588,
+      "sha256": "dd4aab10ddb404b8acbd18071129e67c23301f167adb299985fabe5f1a7a1d5a"
+    },
+    "backend/research_lessons.py": {
+      "bytes": 7041,
+      "sha256": "5cd54b7d6bde82de0d88a74f309e896aae10c930f38258efb3c890752780eeec"
     },
     "backend/research_workbench.py": {
-      "bytes": 35341,
-      "sha256": "cab1c4047fec7e84235fd811f50d63d54c86cb94bc15bdfeca4f6a7961d31f08"
+      "bytes": 39740,
+      "sha256": "8d307a9dcd0deb9415bd27dec627dbebdec4333cdb85b06f41034f05d3385429"
     },
     "backend/sensitive_ui_guard.py": {
       "bytes": 10084,
@@ -447,28 +647,36 @@
       "sha256": "b33e9ac0fdd1e1187d44a5cd413b1e84ea88d5b21d646b898c6e8aa5a58fadf9"
     },
     "backend/task_scoped_action_grant.py": {
-      "bytes": 21609,
-      "sha256": "6baf4361beb3b95aa59205da543cf9b7a2dd6f6669689b50163f8fb271516f1b"
+      "bytes": 25601,
+      "sha256": "6e91dc1dbdf8d17ed496f56cdda3d75fc8df865474ec868a2174927ef43e9cf5"
     },
     "backend/terminal_approval.py": {
       "bytes": 5733,
       "sha256": "1824607edbdf59268dc20764b4960c01248ea1a71df921799f1e004f660bc286"
     },
     "backend/terminal_cli.py": {
-      "bytes": 71436,
-      "sha256": "c40c9110d28bef94909491c97e206765df6efbe4b8a0fbdfc8d26589e9991708"
+      "bytes": 136964,
+      "sha256": "681fdac3bb217be84e14034734062cddb31f13b3f7674797db525b081179db8e"
+    },
+    "backend/terminal_menu.py": {
+      "bytes": 77993,
+      "sha256": "b4b45fb484fd918fda7758ea4fbc5fcf6381b4606a497c30636a3853927a13e7"
     },
     "backend/terminal_service.py": {
-      "bytes": 31015,
-      "sha256": "8575cd4f15a4801aff3633046f19f84d2dd48eb08bb9ce1afb5961f985fa617b"
+      "bytes": 33179,
+      "sha256": "c5de60809b27ff696d010a66e64c6176e9a38f743c4fafbe9dbffdf60b4898fc"
+    },
+    "backend/test_artifact_budget.py": {
+      "bytes": 10892,
+      "sha256": "6ec32dbb38d137e1496a4e57080f8290bbcdd5c64f9ccfc68472314c17c48842"
     },
     "backend/token_market_prices.py": {
       "bytes": 19223,
       "sha256": "4fef66b8006b19c23a7dfdb5bacc09af7749abdc84a6ce4976f7fdb9c7e47f51"
     },
     "backend/wallet_account_roles.py": {
-      "bytes": 3416,
-      "sha256": "e8a701870a3586d65d4030efc8ec102fbe05d9a0fce7e250dd9021cea28db7e8"
+      "bytes": 3414,
+      "sha256": "3d46b62a2fb56cdf32eb134cf8e62646fd24524ccd0a13839e00c709363aac8a"
     },
     "backend/wallet_approval.py": {
       "bytes": 13725,
@@ -490,13 +698,21 @@
       "bytes": 2310,
       "sha256": "4b9df174b7c6896b9358e51f17559db6cdb3a049cc18da3df2211b9c5c9c679b"
     },
+    "gg-cli.cmd": {
+      "bytes": 792,
+      "sha256": "aa5c4474e8dcc4400892a04b362d0e20c4c4e6de59af8a55e00cb059d7d1ab64"
+    },
     "gg-cli.py": {
-      "bytes": 2293,
-      "sha256": "516580b55979426516acf88b3f8ba89849fe6a1e6a140d1c7502b9164a340c8a"
+      "bytes": 3748,
+      "sha256": "3e041c33df12f45e36855134f61a84e42a9bfc7a0b8c24870f96201af6752dcc"
+    },
+    "gg-local-testnet": {
+      "bytes": 4071,
+      "sha256": "e27a08b551f2b1b02d37dd3ab6e9da4588629403551e76783173c59bb8ea2a0b"
     },
     "install.py": {
-      "bytes": 4329,
-      "sha256": "e4208fa16b056f89e955bb06b6f937e9b2eccb983603803f40a2eed1f919d67c"
+      "bytes": 4387,
+      "sha256": "e017cbb4075fc542aff3bda387573bccdbb7e4208880a4c31f491fcf21e4c6fa"
     },
     "install/linux.sh": {
       "bytes": 153,
@@ -510,17 +726,33 @@
       "bytes": 222,
       "sha256": "d34d2636a0464ebd11360d6154a54ad83f79fb473c6890e82df29b40152f71f5"
     },
+    "knowledge/dagoblin-client-contract.md": {
+      "bytes": 6707,
+      "sha256": "a2f09672b5cdbb3760a798d264d0b7093561926af18d9806e55749e4594c97f9"
+    },
+    "knowledge/dagoblin-interface-contract.md": {
+      "bytes": 19911,
+      "sha256": "e3fd926ab18312de12cd1253cebdb68f324890933d7dc77f1534fb4e9190b7a4"
+    },
     "knowledge/dagoblin-lan.md": {
-      "bytes": 27452,
-      "sha256": "b177d3ac2f98494203ae9651cd16f66c36aee7c2257a8e1facd56001eae41a75"
+      "bytes": 28066,
+      "sha256": "bcf7a8405b41a078f64365df34aad4197a84b8d563a1792ffa192c60b6f6456c"
     },
     "knowledge/dagoblin-launch-readiness.md": {
       "bytes": 6405,
       "sha256": "a21dbec19a91b39b378d7ac37cfe49be0e125b3558e36e33249535b4d6a5477d"
     },
+    "knowledge/dagoblin-local-testnet.md": {
+      "bytes": 16113,
+      "sha256": "6b577c0d39cdd1f41903b8b8e6719055554f42a9adcda26b7416d24512a4bfbe"
+    },
     "knowledge/dagoblin-protocol-operators.md": {
-      "bytes": 17500,
-      "sha256": "a6e78c72e5d033cf039face358f5075639b83b15427d104ed2f8ee827361885b"
+      "bytes": 30272,
+      "sha256": "44df713f158d22c92c80585905a1dfd829d8dbd91c2f9b1cab04e22be16ad51d"
+    },
+    "knowledge/dagoblin-wallet-registration.md": {
+      "bytes": 14748,
+      "sha256": "b59108850718de9e531d97911abced5d8fab3e00f8c27db8b8d9d56e8bda18c1"
     },
     "knowledge/gg-network-live.md": {
       "bytes": 12982,
@@ -535,12 +767,12 @@
       "sha256": "4bf822979c351de2d262d285df5621efdd2aa5f09352f3e0daed9b3203225c00"
     },
     "knowledge/research/dagoblin/README.md": {
-      "bytes": 6884,
-      "sha256": "d32b815b06ebe955e12fe7702bc62ffa7259c8e1336e07494cd2e3b09328c708"
+      "bytes": 7082,
+      "sha256": "e9682b9f662abbb7e4e6a3d2994c48194f8177af728defa1145259636b4f73a7"
     },
     "knowledge/research/dagoblin/benchmark-contract.json": {
-      "bytes": 97854,
-      "sha256": "e634bd611323f6d094f00389dab99d4ac2093c105b0eedb7ba57b6116b55a83c"
+      "bytes": 104867,
+      "sha256": "4bf63eb499d8cba195775f8ea43b0536bdae91c2f08afe93014d19255e8a4268"
     },
     "knowledge/research/dagoblin/broader-primary-sources.json": {
       "bytes": 11911,
@@ -575,8 +807,8 @@
       "sha256": "701b2cc98caaf46d1c0a3956d15062c963c25dcdb7d480b1ad70b2b67899046e"
     },
     "knowledge/research/dagoblin/delivery-contract.json": {
-      "bytes": 116372,
-      "sha256": "0f868a9ef205123376665e4610730b5dc2e3f48cf7c1dc672114b55706b1e195"
+      "bytes": 249966,
+      "sha256": "365cebf064d237368c34796432aed27495378a6d857e990989e5300047c8e633"
     },
     "knowledge/research/dagoblin/dependency-security-review-2026-11-01.md": {
       "bytes": 4762,
@@ -706,6 +938,10 @@
       "bytes": 6768,
       "sha256": "67fcd953668bca30944d9b20a574508d393fe70208cd48713725cf06ea579425"
     },
+    "knowledge/research/dagoblin/network-and-offline-comparison-2026-11-15.md": {
+      "bytes": 11146,
+      "sha256": "2e3cda8c6ec70f5c95cb6935866f01924409fccd630275cc9ae10a630c218e7b"
+    },
     "knowledge/research/dagoblin/nonwindows-process-review-2026-11-02.md": {
       "bytes": 5687,
       "sha256": "750b2f4aafe18fabb6bf1264431f634b4ef7d15ecd04626f3b5eda6579badfc9"
@@ -806,6 +1042,10 @@
       "bytes": 11115,
       "sha256": "d14ee78749b2315588c2a7d5ef2a513406ee06f6695bccf728dacea582ee78aa"
     },
+    "knowledge/research/dagoblin/upgrade-emergency-response-draft-2026-11-13.md": {
+      "bytes": 20896,
+      "sha256": "dc2f7310533bb69ed0d54869ca60a820210f30a9149adf3a3776ab394b849cd6"
+    },
     "knowledge/research/dagoblin/verification-cost-review-2026-11-01.md": {
       "bytes": 3683,
       "sha256": "ccbba2fe8b2478b56a33992b8122416a3cff812e9f6bb83d4041a71e534eef9a"
@@ -815,12 +1055,12 @@
       "sha256": "d4be080d7f7cd27e2f6c82e93fc5a87b04631450774c64aeb267941d5c743924"
     },
     "support/dagoblin/README.md": {
-      "bytes": 2201,
-      "sha256": "faf88ae9f7033060f218c83e49c66856d01f56e8a4d2e2086ebbdff2d852b9c5"
+      "bytes": 3771,
+      "sha256": "e4d2c5a2fd5982fd0fcec643e47461be576c05be329720ae00973655ff13d5ac"
     },
     "support/dagoblin/analyze.py": {
-      "bytes": 27274,
-      "sha256": "6ba3f0a2be9082c602b69fb1026992a3be289241b353095a57c996f2fc87649d"
+      "bytes": 74423,
+      "sha256": "c6c800cf14a89f5a09a6e06bf41af6d25f804fd977eac248e2d40a64e86515de"
     },
     "support/dagoblin/capacity.example.json": {
       "bytes": 363,
@@ -835,20 +1075,32 @@
       "sha256": "c94f2d9f0ffb47f6eddca579ac54eddec2f4b22ef2d1fe4213e3f09c1e9e07da"
     },
     "support/gg-cli/README.md": {
-      "bytes": 24072,
-      "sha256": "ab7d550aae9719701cea05f40994196bbbc79e9b89d19e066c565ccb965f7dce"
+      "bytes": 44022,
+      "sha256": "8aa0cd03fe5e992a3b9771290020156420f343de3b3fc732dfd69aee46f9fd03"
     },
     "support/gg-cli/bootstrap.py": {
-      "bytes": 3021,
-      "sha256": "3956e59a7831e1fee4776a94d83cad537bb5bda26f89631591b822cda8635b57"
+      "bytes": 3215,
+      "sha256": "e9767c6b05d358856284a475c766e86247523897b431860d3df8927966e8a702"
     },
     "support/gg-cli/build_release.py": {
-      "bytes": 15099,
-      "sha256": "3ade8d6ccb257e9583f0bcf86aae9f8cfd299d78c91963f44f3eb50b9e6220ac"
+      "bytes": 20195,
+      "sha256": "9f7a44fb733358895c2e67e7ad56095fd6e60b2910a959bba957b5a98e26320f"
+    },
+    "support/gg-cli/examples/README.md": {
+      "bytes": 7792,
+      "sha256": "8f1c959c9f3c321ae300684256e8c5ce3f5afb039642c43ef8c4099fe6186f85"
+    },
+    "support/gg-cli/examples/native_payment.py": {
+      "bytes": 7494,
+      "sha256": "751926f228aa01ac81850509b73e23e716f60fb8c102ba57cbcca37401c7a8cb"
+    },
+    "support/gg-cli/examples/native_payment_vectors.json": {
+      "bytes": 5904,
+      "sha256": "3a6e1ff4d89d8ca77103f4eb5e48bb05f9827e2405f48b9c8b3fc4146a803363"
     },
     "support/gg-cli/install.py": {
-      "bytes": 4329,
-      "sha256": "e4208fa16b056f89e955bb06b6f937e9b2eccb983603803f40a2eed1f919d67c"
+      "bytes": 4387,
+      "sha256": "e017cbb4075fc542aff3bda387573bccdbb7e4208880a4c31f491fcf21e4c6fa"
     },
     "support/gg-cli/install/linux.sh": {
       "bytes": 153,
@@ -863,8 +1115,8 @@
       "sha256": "d34d2636a0464ebd11360d6154a54ad83f79fb473c6890e82df29b40152f71f5"
     },
     "support/gg-cli/repository-README.md": {
-      "bytes": 9062,
-      "sha256": "1d535149bc7e05fd16cb75c157421a25331949675e9a59196a171d9574840413"
+      "bytes": 15745,
+      "sha256": "a1ba9260e8b2d96c57020f864629951d2472a37c760c1842ccc8d7bee47190b0"
     },
     "support/gg-cli/repository.gitignore": {
       "bytes": 264,
@@ -877,6 +1129,18 @@
     "support/gg-cli/requirements.txt": {
       "bytes": 382,
       "sha256": "b3f7e33de078ee8a01f0144b3c5a90b7e4fd18614caf2bfe357e43aaefe40195"
+    },
+    "support/gg-cli/test_install.py": {
+      "bytes": 3747,
+      "sha256": "20d887c648f729928878397e0a8bc58a39d55db1bfcca362d0c73cf76d7baf7d"
+    },
+    "support/gg-cli/test_protocol_cli.py": {
+      "bytes": 26721,
+      "sha256": "bcc8cdd3d5b6c31cef0946fe28b5e388b1aec9e446fe3c42c9368ddd2ac7e8fb"
+    },
+    "support/gg-cli/test_release.py": {
+      "bytes": 17363,
+      "sha256": "35f1eb1ef5cbc69b9665eeed22982ba750455403ffa6e2d71f19c855cd70eb5f"
     },
     "support/gg-consensus/README.md": {
       "bytes": 18510,
@@ -901,6 +1165,14 @@
     "support/gg-consensus/canonical_stream_test.go": {
       "bytes": 2800,
       "sha256": "b5ee190be3e31a3a230e51c015641f309921b9258a05991edaf563d87b91bf69"
+    },
+    "support/gg-consensus/consensus_wal_review.go": {
+      "bytes": 16979,
+      "sha256": "b9d70ff512537d8f618f7a37e774f373c40ecb2013e9925f0c3d84400b71ffbd"
+    },
+    "support/gg-consensus/consensus_wal_review_test.go": {
+      "bytes": 13698,
+      "sha256": "103c362d9e5485744842146b67eeeba1c65d33f2db92cc03b1e80703b83e98a6"
     },
     "support/gg-consensus/dag_archive_work.go": {
       "bytes": 6807,
@@ -1027,8 +1299,8 @@
       "sha256": "e738f4d325d378943cd27407c7ccadd30c8e355668fc1d85d681cb5b36954911"
     },
     "support/gg-consensus/dag_query_client.go": {
-      "bytes": 3483,
-      "sha256": "b7616591369ac3aea0c45a63a67028c4cfe6f2a75fb8b5bb0e2a8e4d818b2e52"
+      "bytes": 4594,
+      "sha256": "a9d20d76ac99ef63b917901e648818d5857c8798636e4d6be20ce73e0645860f"
     },
     "support/gg-consensus/dag_query_client_test.go": {
       "bytes": 1768,
@@ -1167,68 +1439,120 @@
       "sha256": "25b35e185a0c05a43ce4961b2d74f7bc7f32882de7a1f051d7464a6b3a79e191"
     },
     "support/gg-consensus/financial_account_model.go": {
-      "bytes": 10414,
-      "sha256": "ab8ce246527b96a03472293d8209b538ecaa4787f1f0a25c09b54b0efeb8d7e0"
+      "bytes": 11460,
+      "sha256": "72524176b843605cb3aae6f5f316687fc846c76a4036ea80568bdd2e1505f1fc"
     },
     "support/gg-consensus/financial_account_proof.go": {
-      "bytes": 1267,
-      "sha256": "c090549e9980913ca48d9523d894078b1532f3735c459dd3df0a84069756398c"
+      "bytes": 1335,
+      "sha256": "66b0eb1cc69f721bd8dd966da50b155d20e76abe03d1755720cead2682e94865"
     },
     "support/gg-consensus/financial_account_store.go": {
-      "bytes": 13641,
-      "sha256": "4ddb13ed74c5d21184ddb435b63d3be40f8fd0ca3cc19486b5b8ce2708913711"
+      "bytes": 13675,
+      "sha256": "a11294746d456f03b98050bf3f66f6e75ef1d4ec337c3dcebc3bf1159efa1bed"
     },
     "support/gg-consensus/financial_accounts.go": {
-      "bytes": 24571,
-      "sha256": "377e0324ac95775f3c5b0c5947fd54dc23523054f23aa525a4518e55ca5262b6"
+      "bytes": 26922,
+      "sha256": "7a3d7166da7b2314db734a14a142c3fbc62479df5e24aa1bf7e05d916543f136"
     },
     "support/gg-consensus/financial_accounts_baseline_test.go": {
       "bytes": 22363,
       "sha256": "5ec364e4e7c152dbdf33292cfd354bd697e4fddd40af23d17270712c0513c44a"
     },
     "support/gg-consensus/financial_accounts_owned_test.go": {
-      "bytes": 10229,
-      "sha256": "a00d5f57d90472c8d3103cf885e6d604976bb026cd7afc86ee92d88d31bc9ce4"
+      "bytes": 11469,
+      "sha256": "530066d350232259c57f14edaeefd1a007a54c5e00dca3db1400254a0dde584b"
     },
     "support/gg-consensus/financial_accounts_test.go": {
       "bytes": 18729,
       "sha256": "4ae0a18676d1556121b7eca9f1fc460a2bd27f978ccc050a4d8599181d5e2072"
     },
     "support/gg-consensus/financial_accounts_workspace.go": {
-      "bytes": 16924,
-      "sha256": "78273173a600d47b88b2292aa93a290524ca36103294ea547fba457ee76af8c2"
+      "bytes": 18482,
+      "sha256": "2ac0befe17db8ad04f76420698d0e80ebdcfa06747a837135fef936dab38bc60"
     },
     "support/gg-consensus/financial_accounts_workspace_edges_test.go": {
-      "bytes": 15035,
-      "sha256": "f5a9bf160a56e4058cb110660aba37d8117905fbeb67734be3b403ef214047fc"
+      "bytes": 15959,
+      "sha256": "bddb159a3b0dc81d5232ddd2da70dfba75473b6d3bfefca8ba87fbd8f10db7fd"
     },
     "support/gg-consensus/financial_accounts_workspace_parallel_test.go": {
       "bytes": 2157,
       "sha256": "93c138f1c85be8dae1fcdedca99016893737ff57724cecf0e38050eda394444c"
     },
     "support/gg-consensus/financial_accounts_workspace_test.go": {
-      "bytes": 21624,
-      "sha256": "7a25c7b61ce98ba095d048881936e18e4551f86a0a007c8192818d7fd6883109"
+      "bytes": 23993,
+      "sha256": "e40df160ae62f1c0910402a70ffb6883a0f2df9fba385803cafcd25ce00d5b9b"
     },
     "support/gg-consensus/financial_admission.go": {
       "bytes": 5068,
       "sha256": "537ecc3470262c0985805498355bfbfa7290d72a2cbff99278c01a625c9fb30e"
     },
     "support/gg-consensus/financial_candidate_cache.go": {
-      "bytes": 8272,
-      "sha256": "5f158494f5c11a5c6f1e8282deeac1a6ddbf459862542959f8f0fce87f194f2f"
+      "bytes": 8590,
+      "sha256": "7863736f7dc5a9f8d5c1b341bc98763804bd5c628c4e379f05c4e03acffdc072"
     },
     "support/gg-consensus/financial_candidate_cache_test.go": {
-      "bytes": 12471,
-      "sha256": "3fd80e15ea6bc9dc34621019ca683abcd1e31f2a8d14ecf03684f6f33f905e31"
+      "bytes": 24197,
+      "sha256": "94afbae8efba2813a6b0c0f61231d6f488752dd4aa9d3b2f81c667f22f8cced1"
     },
     "support/gg-consensus/financial_capacity_cache_test.go": {
       "bytes": 5365,
       "sha256": "b631afe0306fe91d80e8ebc775eb66f3d4a4df836171b81ef91cfa1184ec2854"
     },
+    "support/gg-consensus/financial_checkpoint.go": {
+      "bytes": 17941,
+      "sha256": "4c8dca7d1e6b1e3435a2993266dd37a5e25c49fab6ae0d983ca723e5cb08b7ba"
+    },
+    "support/gg-consensus/financial_checkpoint_accounts.go": {
+      "bytes": 4347,
+      "sha256": "e5104c2d741f23303b3ef9c77d9754bf89a1d03f1890593a182bfa246b665442"
+    },
+    "support/gg-consensus/financial_checkpoint_accounts_test.go": {
+      "bytes": 5893,
+      "sha256": "4bfcb0d371381097f39e73d20b1bc43a2c432185cda5f0b48136b6d5c9187e80"
+    },
+    "support/gg-consensus/financial_checkpoint_cache.go": {
+      "bytes": 12090,
+      "sha256": "1b7e5512d51d8d316889cb5f6d02753c6cae9a6e322ff0e2a42c820c5ce76ae9"
+    },
+    "support/gg-consensus/financial_checkpoint_create.go": {
+      "bytes": 8528,
+      "sha256": "dd7af85a9f7e386aec4f1c6a47d8d1af371295f4a5852bacc133a8c09db1816c"
+    },
+    "support/gg-consensus/financial_checkpoint_create_test.go": {
+      "bytes": 14361,
+      "sha256": "6201e74e20a4b79b92cefc2a8a30d2f2079958a6b869332ac36eccaa834c8582"
+    },
+    "support/gg-consensus/financial_checkpoint_journal.go": {
+      "bytes": 16117,
+      "sha256": "2ebd8261747e9a3f79952be25d0ca019125623311bb894e694d186e7f7c5b0fc"
+    },
+    "support/gg-consensus/financial_checkpoint_protocol.go": {
+      "bytes": 2940,
+      "sha256": "e9eecb7209deb88fa3fae8863710720395de90b9f11b1d2812297dcf7a5f7853"
+    },
+    "support/gg-consensus/financial_checkpoint_protocol_test.go": {
+      "bytes": 3245,
+      "sha256": "955732e46b97822dc533b078025575e1d42d93eb3f02898ce908f02d3e974231"
+    },
+    "support/gg-consensus/financial_checkpoint_receipts.go": {
+      "bytes": 5056,
+      "sha256": "725aeae946d4459f8a04b4df1bcb9e0b2c5bb203b9fd944c81e0532e73ba2abb"
+    },
+    "support/gg-consensus/financial_checkpoint_resume.go": {
+      "bytes": 13229,
+      "sha256": "4ca596c9e98485aa02bcd92d10774e3a9ad2ab901c88057ccd0384dc6af30a1d"
+    },
+    "support/gg-consensus/financial_checkpoint_resume_test.go": {
+      "bytes": 9661,
+      "sha256": "23fd11899dcfef597c4357a8875c0e42cc1ec8fe099ebd341dd777a8380c1cb8"
+    },
+    "support/gg-consensus/financial_checkpoint_test.go": {
+      "bytes": 9473,
+      "sha256": "052f311a6fb4c635d071e3705514870ce1f471ec3a5602f499d1e2ca03399107"
+    },
     "support/gg-consensus/financial_committee_proof.go": {
-      "bytes": 6273,
-      "sha256": "dcd43350d8160f7519309158e21db8ed9b2553c28c00b454af24b3c7ba607e9c"
+      "bytes": 6893,
+      "sha256": "713e5f49a4a2c33aec2de5c8f66a9526d4cf8f36ef6d7c43f4809cc3f34df6d4"
     },
     "support/gg-consensus/financial_committee_stream_test.go": {
       "bytes": 5266,
@@ -1239,28 +1563,28 @@
       "sha256": "52e7fc8b20093b17e400a53cb137bf8d3604aaa06fdb9c62b804fcab9c2a363a"
     },
     "support/gg-consensus/financial_dag.go": {
-      "bytes": 32751,
-      "sha256": "f7520d2fac64bb9977b82052d9bed1f6ed1f911ce5938604c19af8450c03a426"
+      "bytes": 38517,
+      "sha256": "ec3cdb60e072af99c634b30a6842f91988275a576d438f593111323536b9a2da"
     },
     "support/gg-consensus/financial_dag_test.go": {
-      "bytes": 28373,
-      "sha256": "3f9b8a575d840f393e9bb12534732241035d2b93b12a10295b4691283658d6f2"
+      "bytes": 29611,
+      "sha256": "cf7440f642f6f60f4a3ca3376ca66ba4cab9396d72d68d1997a0aaaa6c6ff63c"
     },
     "support/gg-consensus/financial_decoded_payments.go": {
-      "bytes": 2040,
-      "sha256": "270909899a5ad91f5cfff0289e3ba8ec2f86272208cbd1a4098dee98ea9b8b48"
+      "bytes": 3732,
+      "sha256": "f8c15fab4876e65271189b34c5f2f44782f56cf17e59686ecfde071e493d141b"
     },
     "support/gg-consensus/financial_decoded_payments_test.go": {
-      "bytes": 4824,
-      "sha256": "b1222e28ad7402ecd9b70adf82b9c76445d422eaf081f496f705ab6e4efe156f"
+      "bytes": 12377,
+      "sha256": "25391a06aa61b90c03f302e05a43d3bd24f1d38575844d963f221afba0db7a1b"
     },
     "support/gg-consensus/financial_economy.go": {
-      "bytes": 9709,
-      "sha256": "373d3a474edd855241fc7d67df2919c10445240375cbecc3e90b898838010bd9"
+      "bytes": 10016,
+      "sha256": "a7d135b62f45018ccdda0bd32d9d7a9caacb022e3fd6550e3527c5222fed5b2b"
     },
     "support/gg-consensus/financial_execution.go": {
-      "bytes": 16937,
-      "sha256": "fd24b5a05005f3038b3358bfea6f1a2a70a4d482bc06659304823d210a8c0a9b"
+      "bytes": 18135,
+      "sha256": "ad6ee9ba817ffb3edea882f8fc2add338bcec14052a0d7a1ce4ff3c86a6f0997"
     },
     "support/gg-consensus/financial_execution_test.go": {
       "bytes": 16762,
@@ -1275,40 +1599,52 @@
       "sha256": "3bbd6f2ad9428062155f1b8e746f8a8058298905658ddc67c6a15c45f16b2a2d"
     },
     "support/gg-consensus/financial_history_files_unix.go": {
-      "bytes": 5800,
-      "sha256": "d3634342696ba9be0e9dba5917f1214aaf7165e489b253334cf5fc5c210ef935"
+      "bytes": 10014,
+      "sha256": "62eccce8c2af144e72137e7067fa964b7f3aa1f691d4ce9435d237d781d9c54c"
     },
     "support/gg-consensus/financial_history_files_windows.go": {
-      "bytes": 13191,
-      "sha256": "ca2f6ad9f9d83acd62bb2b1bd317c27545fc00d03927fb52f406371713fae286"
+      "bytes": 18566,
+      "sha256": "0734160fdaa555ca8323496fb27c466a009401c9891c9d91d4cedb57f8295c05"
     },
     "support/gg-consensus/financial_history_files_windows_test.go": {
       "bytes": 9858,
       "sha256": "9f645c828cff77aacc5a37b12aca58472d8ac1485d50af9d827a87e40c92bcbc"
     },
+    "support/gg-consensus/financial_history_inclusion.go": {
+      "bytes": 13910,
+      "sha256": "02aa54f31d056fa12e7a1d240322aefd5c1cba56f37e2b30a0e26ff7034bcfe2"
+    },
+    "support/gg-consensus/financial_history_query.go": {
+      "bytes": 18507,
+      "sha256": "fdb9c87e044ffa9db03dc781c4bca9c11777fce10e4378528d6d59df6ec52f40"
+    },
+    "support/gg-consensus/financial_history_query_test.go": {
+      "bytes": 26944,
+      "sha256": "aa0420ffc57c2e6f9eb2a328f3ad5e324efe3d8bdaf7bafd438c6d4bd5dfd0b7"
+    },
     "support/gg-consensus/financial_history_restore.go": {
-      "bytes": 11145,
-      "sha256": "31a324a812fa0724d63e2e61e0b8d8c6e8a51a4d1052d9d7e133715a96fbb184"
+      "bytes": 11335,
+      "sha256": "df0916e859d099032e5e800b5015013148987c8d53bbf030890e0c599d0b3a27"
     },
     "support/gg-consensus/financial_history_segments.go": {
-      "bytes": 48031,
-      "sha256": "dc1bf8af44e966526bb312af4f8f507f14cc9c211efeacf34b0d330f331c3363"
+      "bytes": 59028,
+      "sha256": "c84f9aef62b7c9acc3a4d502b0962f72bed079b4403eb8503e78b91d89d87cad"
     },
     "support/gg-consensus/financial_history_segments_test.go": {
-      "bytes": 83779,
-      "sha256": "c50805580997af5bb09f0257ad5467e340b28314eb0d4f09e027ed167531b8cf"
+      "bytes": 104299,
+      "sha256": "e907197a319b67d260c053bc40678d4ea5abeeae2cc94c04b19de6f052ae7b8c"
     },
     "support/gg-consensus/financial_history_status.go": {
-      "bytes": 3405,
-      "sha256": "fa45e7b64bf0eb9226c03de2490ea9051aa8ec7813f38259c4b5ab8cf66eb935"
+      "bytes": 3514,
+      "sha256": "2fddcd9ce9d3cc9939b08264615cd7894f6de6f83095c6a32fc7874004becb3c"
     },
     "support/gg-consensus/financial_ledger.go": {
-      "bytes": 14007,
-      "sha256": "3ad6d53cff652a6962da0290b932b9b40e69d27c5d9886b9b36bcc8218dd1360"
+      "bytes": 25666,
+      "sha256": "8988a08ff0693fbeb1b022a78b29bd7aded99d399fa54bf19ac12d6db14a5310"
     },
     "support/gg-consensus/financial_ledger_test.go": {
-      "bytes": 12181,
-      "sha256": "cd5ac5c1fccbc6a49106e20c8af6d573225d682eeb4b6aac114178f7de15a439"
+      "bytes": 16986,
+      "sha256": "25784f9a3db7aeabdd523daee7f0c70f62e31b9ca9fc205c40b70b453031d48b"
     },
     "support/gg-consensus/financial_lineage_store.go": {
       "bytes": 7661,
@@ -1322,9 +1658,17 @@
       "bytes": 9826,
       "sha256": "26b982fe1fba1c5bf385a8593baaad1ad56b49f62b868ddac8dd5b6fd91c05b5"
     },
+    "support/gg-consensus/financial_live_checkpoint.go": {
+      "bytes": 6523,
+      "sha256": "3e3da81947eb0b7495e00a154c395f1bc2256d30ea806706670f61e79ea87e2a"
+    },
+    "support/gg-consensus/financial_live_inclusion.go": {
+      "bytes": 6241,
+      "sha256": "89e8012e15c5b496d686368f9c57baf5f5178887954e1ce368af6e2c08ed9da2"
+    },
     "support/gg-consensus/financial_mining.go": {
-      "bytes": 7933,
-      "sha256": "4817861017e96767e1c90a550aad333f5bd7e2a0b7bd63536a5ea9ad61c7fcea"
+      "bytes": 7878,
+      "sha256": "af05df9e35b8fe4cd58b856e4d59e445f4190c2228bc249f087a1e11bb8a44ab"
     },
     "support/gg-consensus/financial_observer_restore.go": {
       "bytes": 27895,
@@ -1335,8 +1679,8 @@
       "sha256": "b37703abbde7f436151cfc104ff74f0a622496edd1831ce58a3e61e26606e276"
     },
     "support/gg-consensus/financial_owned_restore.go": {
-      "bytes": 15678,
-      "sha256": "48e77d38ccbc7dddff7bd9d90a92dfd30e513b79a2446fcb71980e29eaf53c20"
+      "bytes": 15809,
+      "sha256": "381968e876d399906889df01906623a8549ca172e49ff6830c1a292167fa6af5"
     },
     "support/gg-consensus/financial_owned_restore_other_test.go": {
       "bytes": 114,
@@ -1363,56 +1707,100 @@
       "sha256": "3aeaa78f8632ea2a6e758190281eb11e9aaa00e7510c75678c4a954586f0cbe1"
     },
     "support/gg-consensus/financial_protocol.go": {
-      "bytes": 26265,
-      "sha256": "ad90ecc159513c2b3a928b366aa3cfcd26b75c894fa08177e62a53c5b9909146"
+      "bytes": 28519,
+      "sha256": "5ea2dd732f0f4d1c0f555b01c4c33c1fefa38692a079097d43d8ea2709a5ea13"
     },
     "support/gg-consensus/financial_protocol_block.go": {
-      "bytes": 5608,
-      "sha256": "0fe6f96b87e846bed7049d638eabc484658717b42e61f3c4354b72161a4fe306"
+      "bytes": 8679,
+      "sha256": "9ca235a3316e6921a4af0850ae4f02d868c8966d123f3e12d9fb122ebad26b02"
     },
     "support/gg-consensus/financial_protocol_block_proof.go": {
-      "bytes": 3007,
-      "sha256": "2ec4269f87957517bfa0215bddd2954b2e9e93e85c1396edd4dc7bab5ca1c515"
+      "bytes": 3704,
+      "sha256": "b13379edd91bf7f4b5cef00db6da989203a3025b1d27d8856a71c1934ba81e33"
+    },
+    "support/gg-consensus/financial_protocol_holder_activation_test.go": {
+      "bytes": 12782,
+      "sha256": "6b20e87c64ec900fa81a751e6cb4dbd70cc5339f189c543a1d2a687260a21659"
+    },
+    "support/gg-consensus/financial_protocol_holder_claim.go": {
+      "bytes": 3881,
+      "sha256": "abb416b3537e9336d25caf61584893389493bf6999a5df0294b98507690fcd6f"
+    },
+    "support/gg-consensus/financial_protocol_holder_fees.go": {
+      "bytes": 3042,
+      "sha256": "288860263d6f7c1572b59d4eeb5f9a67475d2a1009cde281a9b478ef5b2187ed"
+    },
+    "support/gg-consensus/financial_protocol_holder_fees_test.go": {
+      "bytes": 3028,
+      "sha256": "3157596c66f59d9a6faf928a2b197dc32ce7033e449efb8d1ffd3f600c240ee6"
+    },
+    "support/gg-consensus/financial_protocol_holder_positions.go": {
+      "bytes": 3867,
+      "sha256": "1a970f47252b76675a1dee82b01f130a2d92fd708c76402b2da929e7d2e71079"
     },
     "support/gg-consensus/financial_protocol_money.go": {
-      "bytes": 15103,
-      "sha256": "50f3071cfc0d8c8dcc42fb6ff0f9b1ca211b1ba54b740d690cb5a2b12af7662b"
+      "bytes": 20342,
+      "sha256": "0bcedc4c72bae479b6967ee3a540e0abbafc3951d0120cf14bb23a918ab266f6"
     },
     "support/gg-consensus/financial_protocol_money_batch.go": {
-      "bytes": 4674,
-      "sha256": "a4ec96a009b24097c1312fa7d6fc6d68bed8b2e836bea256cb5c2fb996e5bbde"
+      "bytes": 5476,
+      "sha256": "e407c3409e7c913aec78db893067927165b6cd6b667fd7e66c75335d0334e351"
     },
     "support/gg-consensus/financial_protocol_operations.go": {
-      "bytes": 18506,
-      "sha256": "4179e934df8ad7d725f6ddcc1cdfd29c21b2d26d3df469348603ef6271a05ad7"
+      "bytes": 24181,
+      "sha256": "b73c0a0e14b55bf716907e577ac84b4590066b4014315bac6953ab1eda646da4"
     },
     "support/gg-consensus/financial_protocol_proof.go": {
-      "bytes": 4151,
-      "sha256": "ec62e06a3b549702a0695e94614febfdaeecc144ac3d65933f92f7d1581a8902"
+      "bytes": 4973,
+      "sha256": "b570bc60fe133dee3a30c299b2a2c17b17d0df07fb8c17cc1dcf793220551e70"
     },
     "support/gg-consensus/financial_protocol_query.go": {
-      "bytes": 12485,
-      "sha256": "dfd10c7777f1672ef127f73f803a8ed72f7b886abb596f6610f42919771267d6"
+      "bytes": 14500,
+      "sha256": "13d8b826f106e9051e5d342d827da56c094eda2142bee020cb034e53b65f86c0"
     },
     "support/gg-consensus/financial_protocol_reward.go": {
-      "bytes": 3634,
-      "sha256": "4a560d71920404b6442ac99b5d6f37968147756156dcdb858c4381faf4f5f8de"
+      "bytes": 3665,
+      "sha256": "fef95e0fbd18054b266b0cd6fd50ebb0957db7b05e40944150a296b9b22dc0d6"
+    },
+    "support/gg-consensus/financial_protocol_rule_upgrades.go": {
+      "bytes": 26825,
+      "sha256": "0e797a1381ffc348f3766f1013e81d868bca1be6e76b2b2c3b62c32a9d1308a8"
+    },
+    "support/gg-consensus/financial_protocol_rule_upgrades_test.go": {
+      "bytes": 42712,
+      "sha256": "a1ac75a210b552befa737f58c1a92543bcaaab4bc43311b5858f53c6edd01e88"
     },
     "support/gg-consensus/financial_protocol_store.go": {
-      "bytes": 12006,
-      "sha256": "c222b8a58e19d4d108491f488af94ca7dbeaf7bf3038b640704054dd0c9e8a0a"
+      "bytes": 12334,
+      "sha256": "191b8dad986bcb3531b7de15ce4259af8b38f4c8aa2855075c4e48c37cc73be6"
+    },
+    "support/gg-consensus/financial_protocol_supply.go": {
+      "bytes": 4189,
+      "sha256": "99a17bb9f5e353658769fa892c080926f80535c8dce9e9c73ec36cd3a4127342"
+    },
+    "support/gg-consensus/financial_protocol_supply_test.go": {
+      "bytes": 3756,
+      "sha256": "8e605ceaa9b2c9e616e4a1476d46077bbde84e273ef8e0f61b69766e5da6ac4d"
     },
     "support/gg-consensus/financial_protocol_test.go": {
-      "bytes": 26777,
-      "sha256": "c408b9d428bc1f9d5b49931fa4b6c68cbfc8a0fe6bef5b259963fe893124e7f9"
+      "bytes": 36008,
+      "sha256": "b8f5bf3fec03f55510c229cc6c48372de240cf23b9014c680503dfe370c4070f"
+    },
+    "support/gg-consensus/financial_protocol_wallets.go": {
+      "bytes": 20511,
+      "sha256": "4352f7e3b8606c66571f9d6ebb1c03aa7439e81640764b4390c9925b490609b8"
+    },
+    "support/gg-consensus/financial_protocol_wallets_test.go": {
+      "bytes": 12260,
+      "sha256": "570d8dbb9605839c7598cb8dbf52b8c658e81d1c0d9db5b1b30c068f3356068a"
     },
     "support/gg-consensus/financial_public_archive.go": {
-      "bytes": 23729,
-      "sha256": "d757a0cc1d6a7211f58ff9bbac0700ad8278c7576b1d8c56d20a7474dc679c3e"
+      "bytes": 24298,
+      "sha256": "5c62a73bd96e5cc1f1e7646413f663abb37d87747d660fa7bb876c99f8abb666"
     },
     "support/gg-consensus/financial_public_archive_test.go": {
-      "bytes": 19808,
-      "sha256": "521a1df9494729b50aa6530c76a4ae5268426733bc08d995b622f9d9486bf748"
+      "bytes": 20385,
+      "sha256": "97ddb389ad144b6e692907badeda8399c7d6a54a5120d9875b0c641a7e9c92d4"
     },
     "support/gg-consensus/financial_query_test.go": {
       "bytes": 3242,
@@ -1423,48 +1811,48 @@
       "sha256": "cafe81cbf642b7108263b9408ce4595463d560c47761ff86ee6d7b30725b92b7"
     },
     "support/gg-consensus/financial_receipt_store.go": {
-      "bytes": 14107,
-      "sha256": "8c538e16bc93f5b6c04e009b97d845ad444e45ce08812718a0ca51c4c9f09a9c"
+      "bytes": 14582,
+      "sha256": "038610e896b1f4021e1ccc4dfb1716da1fbdc4c47cacc4b1fea797f964b46096"
     },
     "support/gg-consensus/financial_receipt_test.go": {
       "bytes": 8440,
       "sha256": "08e9cc75752bf4d2cc4c00359f787632d77ed916470549777665d33fc7462f19"
     },
     "support/gg-consensus/financial_registry.go": {
-      "bytes": 21043,
-      "sha256": "35cf0e1e0f5aa80d9215b7d68dd89b676161ea5e39b19e1cec5ab2c7b57674eb"
+      "bytes": 21032,
+      "sha256": "fa17ced166b75dd880f96bdf3d7800c23ee3b2d746560b2f79134c838445d526"
     },
     "support/gg-consensus/financial_registry_capacity_reference_test.go": {
       "bytes": 18315,
       "sha256": "b8d65bbdb02c57306f3efd8c8aebc4dea0903bf926cbd59cb60533e267caa371"
     },
     "support/gg-consensus/financial_registry_owned_test.go": {
-      "bytes": 12012,
-      "sha256": "bc5c6e562b46d7dca9bbec9cc7662fa7fb3553075cbe347c1145405b903760b1"
+      "bytes": 12377,
+      "sha256": "59a7bfe6fecbdfc21edffaf425521b53c67b9c2210f96136a68ba384c88e433e"
     },
     "support/gg-consensus/financial_sdk_history.go": {
-      "bytes": 8451,
-      "sha256": "2e9856d025c2d41715ac20ecf32b14bcbedf42096136c7158c90106c475dfd08"
+      "bytes": 9405,
+      "sha256": "d73fa9ea76e9043bcd4daa4f2b111fc58c9231cfa58822ba1c9fcba647e4c56e"
     },
     "support/gg-consensus/financial_sdk_recovery.go": {
       "bytes": 5135,
       "sha256": "1de8a9305917a5d996ddf216dcec2b04c7293e0a8860b2b457b782d9e8736209"
     },
     "support/gg-consensus/financial_selection.go": {
-      "bytes": 8416,
-      "sha256": "a9cb0a4c20579c67240fc940697b518ecf534e0271829ce5f9d9a293d1235984"
+      "bytes": 12445,
+      "sha256": "bffd3fa2f13fb1d33ed64a54caff86fa76f7eafa81a9920ca7d338e97cb2f1f7"
     },
     "support/gg-consensus/financial_selection_test.go": {
-      "bytes": 10916,
-      "sha256": "432cff0d37799d5dd5a810af57f65686cc3480ed3fd2effde4770f8e2635b6b6"
+      "bytes": 25756,
+      "sha256": "944ee0e12d190087982696d33e67b940d4d6dea5971ae74a4f9a9c7c8f545bf9"
     },
     "support/gg-consensus/financial_state.go": {
-      "bytes": 6277,
-      "sha256": "4c9ba338f4b977aa585e45f44a17207ec768dd06f518e997757315fed2ec8652"
+      "bytes": 6321,
+      "sha256": "c22ca6f47e9a7890a752c67a2499bf79bc3a041c85916daea7a3931f1832f0f0"
     },
     "support/gg-consensus/financial_store.go": {
-      "bytes": 31026,
-      "sha256": "cc8984cf4a74d5715d75912dfeb4fccdcf4ecafdaff6c01e76c4245d4b57d431"
+      "bytes": 40664,
+      "sha256": "7cc4d07366eeb50d73aceb5b9faddbac69ff51c5243f4f9d32ee2aba1a1398c4"
     },
     "support/gg-consensus/go.mod": {
       "bytes": 7048,
@@ -1475,28 +1863,28 @@
       "sha256": "80a164ee478f04b3c35e600227350ae6ffc12f0ad4b43e76f1444992c55870bc"
     },
     "support/gg-consensus/install_toolchain.py": {
-      "bytes": 18411,
-      "sha256": "dcdfb1bc472e3add7e938779049c8f2cd99d323e462bfa366eecacd250133242"
+      "bytes": 18869,
+      "sha256": "0a418e193f7bc97462517b7b27a3eb16a2a61f5bea68ce1ce79ae3aa6dc86af6"
     },
     "support/gg-consensus/json_strict_test.go": {
       "bytes": 7595,
       "sha256": "3130e179b5287a04a016f0fbf7cd0ea32ed727917bbf519d2380ed2d80c4eec8"
     },
     "support/gg-consensus/ledger.go": {
-      "bytes": 50736,
-      "sha256": "e10daae026807afffb24daacdbe51923bad29e763079c3d0b531818c32625fc0"
+      "bytes": 55574,
+      "sha256": "0573a8c6b6ba9cef6ea1f6b64976fb30e90c0e8be18309c70c029ba8ff49fc40"
     },
     "support/gg-consensus/ledger_test.go": {
-      "bytes": 14017,
-      "sha256": "8aa4cad3b31c92f006e713145032da962e4a5f2f3a1662861acbadd9afaa9049"
+      "bytes": 15259,
+      "sha256": "c638328c8f158cfbbd50c825632f0a18315046bbfc9033316ccc5ffdfb625f6d"
     },
     "support/gg-consensus/light/wasm_main.go": {
       "bytes": 1692,
       "sha256": "ddd489ec8a2b4305c4e96f9ea7df89ae5bb503a1023c10235339905127c072a9"
     },
     "support/gg-consensus/main.go": {
-      "bytes": 33076,
-      "sha256": "db360387840a9da583eeb1641f897b53fc7b40ecc22718a42561bea2ad3900a9"
+      "bytes": 37203,
+      "sha256": "489db357f8c9f8436d960316b93fb4dec6e9d9305b0488aa2982577d27381a41"
     },
     "support/gg-consensus/membership.go": {
       "bytes": 6621,
@@ -1535,52 +1923,120 @@
       "sha256": "34c686cf7fc935fac214e38431656ea049dcf69a62f7c4347c9e48db5d367c31"
     },
     "support/gg-consensus/native_resources.go": {
-      "bytes": 8114,
-      "sha256": "810f03cf7589d5d24d38351da239567f54848b3c1b406889044a83f8233dd9de"
+      "bytes": 9405,
+      "sha256": "2a065162210249481377368144bba4190d948e843e7588f2d785c779556206e2"
     },
     "support/gg-consensus/native_resources_test.go": {
-      "bytes": 18737,
-      "sha256": "eb47979b2a3d16ebff7f20622957904c5d28c35bb33b8cf4f264b9997a64ffc8"
+      "bytes": 20009,
+      "sha256": "7d83e3d2cf74afb2fd9063129ae18d51c76dd3bd075b9f19573c4a7f57c9dc1c"
     },
     "support/gg-consensus/native_resources_transport_test.go": {
-      "bytes": 11983,
-      "sha256": "801a90a8e96adc9c0a950aff35123639c7ba00c6ff3d5a3a83c8fdec91a53337"
+      "bytes": 13270,
+      "sha256": "44cd6af8f4dae4c1c61f1459a70b3c72817cc88e166ef0c132ad4c039a9551e8"
+    },
+    "support/gg-consensus/native_stop_commit_windows_test.go": {
+      "bytes": 11050,
+      "sha256": "82eb0b90e799a8d8e8312abbf987be72e052b1864a314155ce699365c2fc36de"
+    },
+    "support/gg-consensus/native_stop_control.go": {
+      "bytes": 1742,
+      "sha256": "89b1ed4f920852bc1f1d86de0dfef5dfe12899bf735475cfe27f30c3d53dd7a8"
+    },
+    "support/gg-consensus/native_stop_control_other.go": {
+      "bytes": 287,
+      "sha256": "a07638af9a80f34d80655f5c0de068aaaf0fe1bb2a544dbecb8066408f825cf3"
+    },
+    "support/gg-consensus/native_stop_control_test.go": {
+      "bytes": 2491,
+      "sha256": "699caafc7ee8c4452645fe94c95a54894feddaf6099e31dee5ebc3e42d327ac8"
+    },
+    "support/gg-consensus/native_stop_control_windows.go": {
+      "bytes": 4797,
+      "sha256": "15e021250dda935d4dfae24ddfdb51f00b4b8cd3964a0690d10f178ce1e7c359"
+    },
+    "support/gg-consensus/native_stop_control_windows_test.go": {
+      "bytes": 9581,
+      "sha256": "a0b7143f957b1c33d09c122b4491b19dc390c0df36832a8ae8951e3a7287f9b4"
+    },
+    "support/gg-consensus/native_stop_sdk_windows_test.go": {
+      "bytes": 15292,
+      "sha256": "18d51d5843afe2f1f764c79a554788c3169737e7dbd245288ece56c2f0286999"
     },
     "support/gg-consensus/owned_recovery.go": {
-      "bytes": 19608,
-      "sha256": "58c016aa7bf41c476d32cb6e0c2aea0206614a277a0a1a0ba3504bb689b8a50b"
+      "bytes": 28152,
+      "sha256": "f6ad5f0b64f8803656557cb8f6a4caa16aedf2cc70273fe06489e012d5d1390c"
+    },
+    "support/gg-consensus/owned_recovery_atomic_temp_test.go": {
+      "bytes": 6040,
+      "sha256": "91a826af63dfecc4788d97eba2aca92cda706be429a18efba5406bd883fdea52"
+    },
+    "support/gg-consensus/owned_recovery_catchup_test.go": {
+      "bytes": 7641,
+      "sha256": "1a5904811a17c761bd82b6ad43d1efaa69b86e11783219312f344ab7052aaa6b"
     },
     "support/gg-consensus/owned_recovery_floor.go": {
-      "bytes": 11435,
-      "sha256": "a2618b464db42684689a1a00aa92dfc5823b3621021636e0a8b09d8ab5e80454"
+      "bytes": 16648,
+      "sha256": "5efb2e7c24f806a3c23c6b6a9f2d54566a05103ab729fc9ff10e682298b594ba"
     },
     "support/gg-consensus/owned_recovery_floor_test.go": {
       "bytes": 17016,
       "sha256": "888f9b5bb08228e91069197aafcb65474a58ecb524423f7f434f4912e78f67f9"
     },
+    "support/gg-consensus/owned_recovery_namespace.go": {
+      "bytes": 6664,
+      "sha256": "720ad3beb42f8dad0a6797a8583ab814fd07cc2f6ae2795512f992b25fd04b50"
+    },
+    "support/gg-consensus/owned_recovery_namespace_test.go": {
+      "bytes": 12225,
+      "sha256": "7f05befe83e811ae21ab1d95a7d43a621c4f029bfcc5d9a6a61078898840579d"
+    },
+    "support/gg-consensus/owned_recovery_namespace_windows_test.go": {
+      "bytes": 1517,
+      "sha256": "fb54d14e4e9b74aaee118229bcd68f4eeb0742ad9b9a2d9900f635c5209c41b8"
+    },
+    "support/gg-consensus/owned_recovery_p2p_windows_test.go": {
+      "bytes": 22048,
+      "sha256": "cf1ee041f025cdeddf6bdda4f0cfd934f13fffe3b1c205d4e6d4aed0755b571b"
+    },
     "support/gg-consensus/owned_recovery_test.go": {
-      "bytes": 12750,
-      "sha256": "f7e579cf6bac31483f790b41d923e5ed2caf25ed6717e1dd41239796d9c51dd9"
+      "bytes": 14012,
+      "sha256": "ed457397ea578cde29dfb9a51e49d9617119d63a2f24d6764102b8b3dec23068"
+    },
+    "support/gg-consensus/owned_recovery_validator_catchup_test.go": {
+      "bytes": 5547,
+      "sha256": "8d0fcdab164a05aaaec3e7f6eebf40b6292c5b6debac825ce96240132685c4e3"
     },
     "support/gg-consensus/owned_sdk_context_test.go": {
       "bytes": 6354,
       "sha256": "cb895f09036b41b889ee21dd7c93512af23abaf4c8566dc0584ec9a3123d84bc"
     },
     "support/gg-consensus/protocol_transport.go": {
-      "bytes": 15408,
-      "sha256": "b3105f13d4c7641b1f9b6ad4c9bfaf08cb98ee478631c53a28e39beefd32277b"
+      "bytes": 15415,
+      "sha256": "cbb33ccb542a112f60ecf13432e9e6c0924dfd00915399e7d6a57cf70072d3cd"
     },
     "support/gg-consensus/protocol_transport_test.go": {
-      "bytes": 7714,
-      "sha256": "05595f7c85461124d79f730a063f79385d8df3e828098796e34a6d493373e3c2"
+      "bytes": 10016,
+      "sha256": "b6cc1bfe227b117ecc97a1d7ccce69a932eb6098109ddc51596e565f99620f56"
+    },
+    "support/gg-consensus/protocol_transport_traffic.go": {
+      "bytes": 3199,
+      "sha256": "cb67020111824a223aef877bd62ace4d32ef4bfad8717b0cd5201974407ac0d3"
+    },
+    "support/gg-consensus/protocol_transport_traffic_test.go": {
+      "bytes": 9630,
+      "sha256": "d1b3d600e44824e3cd6c17777ed7ac265d3d3f3835d6aa0d701be8293e60be89"
+    },
+    "support/gg-consensus/sdk_idle_proof_test.go": {
+      "bytes": 9870,
+      "sha256": "5b35199bf42457008f2f5da7788179788512f40fc8c1ea13f046d6280e5576db"
     },
     "support/gg-consensus/sdk_overlay.py": {
-      "bytes": 9417,
-      "sha256": "79759e203f537ddef0c32c9f119526ebbddd64132274555380f0a82792aca120"
+      "bytes": 17198,
+      "sha256": "2a6a27ff31682063a6fc698d67ccd1a2a3ee0666c893d190de8301c61fb71f8f"
     },
     "support/gg-consensus/sdk_patches.json": {
-      "bytes": 6136,
-      "sha256": "b718fa853bc8fe176a046465edb514765437842ba43dac381ad8c82e38d173d6"
+      "bytes": 107451,
+      "sha256": "c15575211cdd666214faac5e8252df435c5d8c96d339f87af26cbcf7887d989b"
     },
     "support/gg-consensus/sdk_peer_lifecycle_test.go": {
       "bytes": 2532,
@@ -1591,8 +2047,8 @@
       "sha256": "a37c410627d06c35b08eb1dbea44a06277ee9a6f19b79d7a16b37aa669ea0dc8"
     },
     "support/gg-consensus/sdk_reconnect_test.go": {
-      "bytes": 2772,
-      "sha256": "e70a3277f8b4c49ffa358400bef6bef7833268fcdda731b97f7c598e04e95e14"
+      "bytes": 4492,
+      "sha256": "6de1d894e4bf42e6e18e4a3cbafbd19ef486d5ce366f2c8db0d3b805132a4902"
     },
     "support/gg-consensus/signature_cache_test.go": {
       "bytes": 2802,
@@ -1623,8 +2079,8 @@
       "sha256": "58eeefd94f086390d223948d70e886b4441ff5080ac9a74be67b09e5903446bf"
     },
     "support/gg-consensus/verify.go": {
-      "bytes": 20038,
-      "sha256": "92c87ea70be9e5c0a4d638d46aed1e8a3d272c01d59faac76ab4c4360e08a45a"
+      "bytes": 21914,
+      "sha256": "6607cac292480110804432fb4b645a46aa9b1111e97376efe23eec9729a6ab27"
     }
   }
 }
