@@ -11,8 +11,8 @@
       "sha256": "5c0e17386f5716fadfbf2e6599769715a236e3069629e7087b421d3af8c55721"
     },
     "README.md": {
-      "bytes": 17058,
-      "sha256": "21873e33edc236f1c9ee3a9bf0d1cd2e539750a503659b70125f959e784f9ade"
+      "bytes": 17786,
+      "sha256": "02cecaa11e60ea90b74720e10d80ab2fc8bc40eaeeecc193ac27163a33006198"
     },
     "backend/__init__.py": {
       "bytes": 37,
@@ -79,8 +79,8 @@
       "sha256": "9104e774addd40bf52647b2bd207ce9a8821d0771cdc8728903598ffdcbf389a"
     },
     "backend/gg_committee_history.py": {
-      "bytes": 17568,
-      "sha256": "12c1430798c95bf4e027eca8861b3d3e48f9dbc29a263f000350c027ae5e0452"
+      "bytes": 20010,
+      "sha256": "29635fe04cae587838332250d67234d7783a4d12da711072df0b2309c243fa1e"
     },
     "backend/gg_consensus.py": {
       "bytes": 58150,
@@ -95,8 +95,8 @@
       "sha256": "f3bad7e50e738a9433e426c317e36e985a92887c2a55ae48d5039e1b03a78434"
     },
     "backend/gg_consensus_process.py": {
-      "bytes": 30566,
-      "sha256": "628d53a1f784beebbafffdee2da51bca39b7fd4bc57d025e2d1949d4d34cedfe"
+      "bytes": 30949,
+      "sha256": "9766553773210c40c961a9706fbd135687fef69f435c9437baec7edd249d7c3e"
     },
     "backend/gg_consensus_profile.py": {
       "bytes": 45118,
@@ -163,8 +163,8 @@
       "sha256": "bf9265f145ed50927a63113f3a5ada23932876cbcd9bfba3e1d8cab31a827994"
     },
     "backend/gg_dagoblin_explorer.py": {
-      "bytes": 28048,
-      "sha256": "275a8956621ef9f326c039cb51bf091d9747d4897429156971f251df9f8d56f7"
+      "bytes": 30510,
+      "sha256": "8ce857f741f3d0ec6aed047e41de94c733cea0fbb392b32486e8d2ae56171506"
     },
     "backend/gg_dagoblin_history.py": {
       "bytes": 30478,
@@ -455,8 +455,8 @@
       "sha256": "88ee24054d2669d19381c7f7e62f179dc0a73e63224f30658b0d9b7fd7ff2334"
     },
     "backend/gg_protocol_producer.py": {
-      "bytes": 97303,
-      "sha256": "b01a09d2df3371189e37d6cfae9b2a4dd0abe97ea86d0c2819c599fa8f74e6a9"
+      "bytes": 97423,
+      "sha256": "0e5bca125bb6e6590620065555fb020364a148c35770389b8207e4f8645a55bd"
     },
     "backend/gg_protocol_provisioning.py": {
       "bytes": 17706,
@@ -471,12 +471,12 @@
       "sha256": "78533bcdadec8832cd5094899d1ae61bb2fd0eec5816e1de28e70a361272450e"
     },
     "backend/gg_protocol_runtime.py": {
-      "bytes": 362036,
-      "sha256": "0c9f50d9d4ee486729a27331df41d06f99058179a80cbc00737801155ce53f6c"
+      "bytes": 363444,
+      "sha256": "92387ad4380499266b2623ff1bea3f5ea21e2e272bc5dca22778e9094bdb97f9"
     },
     "backend/gg_protocol_setup.py": {
-      "bytes": 38957,
-      "sha256": "bf05ee9b5648e597378fcf4f3eb7496e422a59a04e762af4e2b3ada38c29c521"
+      "bytes": 40589,
+      "sha256": "2a7f68f98d267b39cbe942e5923b47b7baa089216fbba0810463c55b62089310"
     },
     "backend/gg_protocol_transport.py": {
       "bytes": 30391,
@@ -495,8 +495,8 @@
       "sha256": "efc436052a8e97642c7f561e70c0ace643a7a6c8cf97e16e5c7d101e6a7c2778"
     },
     "backend/gg_protocol_work_renewal.py": {
-      "bytes": 35149,
-      "sha256": "8eadb8dd1480e70ed180a4440f495a45e85cd0eb8884b08704663d4061bd2605"
+      "bytes": 36496,
+      "sha256": "e23c4beecaba52568273e10a407aa00217bbc17f4dc6efa1d7ddc396110f1e28"
     },
     "backend/gg_protocol_work_window.py": {
       "bytes": 14787,
@@ -655,8 +655,8 @@
       "sha256": "1824607edbdf59268dc20764b4960c01248ea1a71df921799f1e004f660bc286"
     },
     "backend/terminal_cli.py": {
-      "bytes": 136964,
-      "sha256": "681fdac3bb217be84e14034734062cddb31f13b3f7674797db525b081179db8e"
+      "bytes": 137043,
+      "sha256": "ee3ff9c4cb54d37bbbd628a4b0e2449a7c0d9fbf13dce506189262859248c7aa"
     },
     "backend/terminal_menu.py": {
       "bytes": 80826,
@@ -1055,12 +1055,12 @@
       "sha256": "d4be080d7f7cd27e2f6c82e93fc5a87b04631450774c64aeb267941d5c743924"
     },
     "support/dagoblin/README.md": {
-      "bytes": 3771,
-      "sha256": "e4d2c5a2fd5982fd0fcec643e47461be576c05be329720ae00973655ff13d5ac"
+      "bytes": 4352,
+      "sha256": "a59e4c97e7a9af0b3622b063556e01fcd8e1ad37dea05aa83a408ddd28883e9a"
     },
     "support/dagoblin/analyze.py": {
-      "bytes": 79370,
-      "sha256": "2dcafaea6ae35b9a85b7104c7e6189e28a47ebaf8297ff894c08b0c91d8d2efe"
+      "bytes": 79855,
+      "sha256": "b679424281bd834733ca6425728c9f677d113ee18982670de070d72713fb1d16"
     },
     "support/dagoblin/capacity.example.json": {
       "bytes": 363,
@@ -1075,8 +1075,8 @@
       "sha256": "c94f2d9f0ffb47f6eddca579ac54eddec2f4b22ef2d1fe4213e3f09c1e9e07da"
     },
     "support/gg-cli/README.md": {
-      "bytes": 44022,
-      "sha256": "8aa0cd03fe5e992a3b9771290020156420f343de3b3fc732dfd69aee46f9fd03"
+      "bytes": 46348,
+      "sha256": "5dfcf7fade979711f56cd56f5828bd724bb6cc9969545e04d24778600f84fb2d"
     },
     "support/gg-cli/bootstrap.py": {
       "bytes": 3215,
@@ -1115,8 +1115,8 @@
       "sha256": "d34d2636a0464ebd11360d6154a54ad83f79fb473c6890e82df29b40152f71f5"
     },
     "support/gg-cli/repository-README.md": {
-      "bytes": 17058,
-      "sha256": "21873e33edc236f1c9ee3a9bf0d1cd2e539750a503659b70125f959e784f9ade"
+      "bytes": 17786,
+      "sha256": "02cecaa11e60ea90b74720e10d80ab2fc8bc40eaeeecc193ac27163a33006198"
     },
     "support/gg-cli/repository.gitignore": {
       "bytes": 264,
